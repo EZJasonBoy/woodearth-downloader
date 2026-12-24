@@ -1,5 +1,13 @@
 # 宇宙下载器
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=for-the-badge" alt="License"></a>
+  <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 10+">
+  <img src="https://img.shields.io/badge/Version-0.8.1-orange?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/Size-2.9%20MB-brightgreen?style=for-the-badge" alt="Size">
+  <img src="https://img.shields.io/badge/Plugins-8-9cf?style=for-the-badge" alt="Plugins">
+</p>
+
 一个很小的安卓下载器，核心是**纯数据的插件系统** —— 没有 JS 引擎、没有 native 代码、没有套壳第三方下载内核。
 
 它只做一件事：把 HTTP/HTTPS 文件快速、可靠地下下来。它不是浏览器替代品，并且**明确不做 BT / 磁力**。
